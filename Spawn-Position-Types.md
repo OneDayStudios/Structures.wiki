@@ -1,0 +1,13 @@
+*     DeepUnderground
+*     NearSurfaceUnderground
+*     BottomOfSurfaceLiquid
+*     InSurfaceLiquid
+*     OnSurfaceLiquid
+*     OnSurfaceSolid
+*     InAir
+*     InLowOrbit
+*     InOrbit
+*     InHighOrbit
+*     InLowSpace
+*     InSpace
+*     InHighSpace
