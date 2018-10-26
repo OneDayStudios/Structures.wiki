@@ -51,4 +51,5 @@
 **spawnsOrbiting:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
 
 **damageLevelChance:** This is a list of each Spawn position type mapped to each Structure Damage Level and a chance value (0-100) for this to spawn.
+
 **spawnsInBiomes:** This is a list of each biome type mapped to a chance value (0-100) for this to spawn.
