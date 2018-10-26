@@ -4,7 +4,7 @@
 
 **canBeThemed:** True/False whether or not this structure can have certain blocks selectively replaced based on biome (eg: Replacing dirt with sand in the desert).
 
-**canBeThemed:** 0-100 base level chance for this structure to be considered for spawning. This is a global configuration setting that is calculated before any of the remaining options below.
+**baseChance:** 0-100 base level chance for this structure to be considered for spawning. This is a global configuration setting that is calculated before any of the remaining options below.
 
 **limitPerDimension:** 0-n limit of how many times this structure can be randomly spawned in a single dimension (including Space/system dimensions).
 
