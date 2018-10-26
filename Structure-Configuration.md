@@ -1,7 +1,11 @@
 **Name:** This is a unique name for the structure. It should generally be whatever the schematic's file name is without the extension.
+
 **Schematic:** This is the name of the schematic file. It should be suffixed with the .schematic extension, but this is not necessary.
+
 **canBeThemed:** True/False whether or not this structure can have certain blocks selectively replaced based on biome (eg: Replacing dirt with sand in the desert).
+
 **canBeThemed:** 0-100 base level chance for this structure to be considered for spawning. This is a global configuration setting that is calculated before any of the remaining options below.
+
 **limitPerDimension:** 0-n limit of how many times this structure can be randomly spawned in a single dimension (including Space/system dimensions).
 **limitPerDimension:** 0-n limit of how many times this structure can be randomly spawned in a single system (includes Space/system dimension as well as all planet dimensions).
 **limitPerGalaxy:** 0-n limit of how many times this structure can be randomly spawned in a single galaxy (includes all space/system dimensions and planet dimensions in the galaxy. Note this applies to the Galactic Void in Each cluster also, which is treated as a galaxy.
