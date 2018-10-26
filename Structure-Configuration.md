@@ -33,13 +33,22 @@
 **maxGravity:** Default: 1.0, This is the maximum gravity on a world that will be considered for generation. Higher than this value will result in generation failing. (Note: Gravity is from 0.0 to 1.0, with most moons under <0.5).
 
 **spawnsAtPosition:** This will be a static list of positions in the universe this NPC WILL spawn. **To be added.**
+
 **spawnsDeepUndergroundOn:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
+
 **spawnsNearSurfaceOn:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
+
 **spawnsOnBottomOfSurfaceLiquidsOn:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
+
 **spawnsInSurfaceLiquidsOn:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
+
 **spawnsOnLiquidSurfaceOf:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
+
 **spawnsOnSolidSurfaceOf:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
+
 **spawnsInAirOn:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
+
 **spawnsOrbiting:** This is a list of each celestial type and a chance value (0-100) for this to spawn.
+
 **damageLevelChance:** This is a list of each Spawn position type mapped to each Structure Damage Level and a chance value (0-100) for this to spawn.
 **spawnsInBiomes:** This is a list of each biome type mapped to a chance value (0-100) for this to spawn.
