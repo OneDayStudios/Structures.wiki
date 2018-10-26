@@ -1,4 +1,5 @@
-* **Name:** This is a unique name for the structure. It should generally be whatever the schematic's file name is without the extension.
+**Name:** This is a unique name for the structure. It should generally be whatever the schematic's file name is without the extension.
+
 
 {
   "configuration": {
